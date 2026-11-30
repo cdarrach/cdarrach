@@ -10,25 +10,22 @@ I'm naturally curious, enjoy solving challenging technical problems, and like fi
 
 ## Tech Stack
 
+### Development Tools
+- **Python:** pandas, NumPy, SciPy, matplotlib, statsmodels, Plotly
+- **SQL & Databases:** PostgreSQL, complex queries, joins, transformations, data validation
+- **Data Engineering:** ETL/ELT, data migration, data integration, dbt
+- **Cloud:** AWS (EC2, S3, RDS)
+- **Containerization:** Docker
+- **Version Control:** Git / GitHub
+- **Development Environments:** Jupyter, VS Code, PyCharm, Claude Code
+- **Command Line:** Linux, Bash, zsh, SSH
+
 ### Data Engineering & Integration
 - ETL/ELT development, data extraction and transformation
 - Data migration, mapping, profiling, and integration
 - Data modeling, schema mapping, and transformation logic
 - Data validation, reconciliation, and quality assurance
 - Referential integrity, anomaly detection, and automated testing
-
-### Programming & Data Analysis
-- **Python:** pandas, NumPy, SciPy, matplotlib, statsmodels, Plotly
-- **SQL:** PostgreSQL, complex queries, joins, transformations, and data validation
-- **Excel:** Advanced formulas, data cleaning, KPI tracking, and reporting
-- **dbt:** Automated engineering workflows
-
-### Cloud & Development Tools
-- **AWS:** EC2, S3, RDS
-- **Docker:** Containerized development and data processing
-- **Git / GitHub**
-- **Jupyter, VS Code, Claude Code**
-- **Command line:** Bash, zsh, SSH
 
 ### Enterprise Delivery & Collaboration
 - Enterprise SaaS implementations and production data migrations
@@ -55,20 +52,26 @@ My research background gave me experience with a broad range of programming lang
 - **Mathematica:** Numerical modelling
 - **Linux / Ubuntu:** Academic and research environments
 - **LaTeX / Overleaf:** Scientific and technical documentation
+- **Excel:** Advanced formulas, data cleaning, KPI tracking, and reporting
 
+### Actively Learning
+- **Workflow Orchestration:** Apache Airflow
+- **Data Warehousing:** Snowflake
+- **CI/CD & Automation:** GitHub Actions, automated testing and deployment
+- **Data Testing:** Pytest, data pipeline testing
 
 ---
 
 ## I'm Motivated By
 
 - Building scalable, maintainable data workflows and solving challenging technical problems
-- Experimenting, learning, and continuously improving 
+- Experimenting, learning, and continuously improving
 - Creating useful tools, processes, and solutions
 - Supporting STEM education and making technical fields more accessible
 
 ---
 
-## Feel free to explore my latest project repos or reach out on LinkedIn as I'm happy to connect or collaborate!
+## Feel free to explore my latest project repos or reach out on LinkedIn. I'm happy to connect or collaborate!
 
 - Based in **Charlottetown, PEI** | Open to **remote roles in data analytics/engineering/science**
 
