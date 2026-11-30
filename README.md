@@ -5,12 +5,6 @@ I'm a data professional with a background in **experimental particle astrophysic
 
 ---
 
-### Currently Working On / Learning
-- Building a small collection of **data engineering projects** (Python + pandas/SQL-based workflows)
-- Expanding understanding of **ETL workflows, data validation, and migration processes**
-- Developing an early-stage **React prototype** for an educational mobile app concept
-
----
 
 ### Technical Experience
 
