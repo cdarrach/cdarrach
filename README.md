@@ -73,7 +73,7 @@ My research background gave me experience with a broad range of programming lang
 
 ## Feel free to explore my latest project repos or reach out on LinkedIn. I'm happy to connect or collaborate!
 
-- Based in **Charlottetown, PEI** | Open to **remote roles in data engineering/science/analytics**
+- Based in **Charlottetown, PEI** | Open to **remote/hybrid roles in data engineering/science/analytics**
 
 <div align="center">
   <a href="https://www.linkedin.com/in/cdarrach/" target="_blank">
