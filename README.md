@@ -41,7 +41,7 @@ I'm naturally curious, enjoy solving challenging technical problems, and like fi
 My research background gave me experience with a broad range of programming languages, environments, and tools:
 
 - **C/C++:** Research-level data analysis and UI tool development
-- **Java:** Introductory object-oriented programming
+- **Java:** Object-oriented programming
 - **MATLAB:** Undergraduate research and numerical analysis
 - **React:** Component-based development and UI prototyping
 - **Node.js:** JavaScript runtime and application development
