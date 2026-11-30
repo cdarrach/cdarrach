@@ -71,7 +71,7 @@ My research background gave me experience with a broad range of programming lang
 
 ---
 
-## Feel free to explore my latest project repos or reach out on LinkedIn. I'm happy to connect or collaborate!
+## Feel free to reach out on LinkedIn - happy to connect or collaborate!
 
 - Based in **PEI, Canada** | Open to **remote/hybrid roles in data engineering/science/analytics**
 
