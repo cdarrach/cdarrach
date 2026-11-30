@@ -8,7 +8,7 @@ I'm naturally curious, enjoy solving challenging technical problems, and like fi
 
 ---
 
-## Primary Skills Stack
+## Tech Stack
 
 ### Data Engineering & Integration
 - ETL/ELT development, data extraction and transformation
@@ -39,7 +39,7 @@ I'm naturally curious, enjoy solving challenging technical problems, and like fi
 
 ---
 
-## Additional Tech Stack
+## Additional Skills
 
 My research background gave me experience with a broad range of programming languages, environments, and tools:
 
