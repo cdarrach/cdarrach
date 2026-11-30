@@ -8,12 +8,12 @@ I'm naturally curious, enjoy solving challenging technical problems, and like fi
 
 ---
 
-## Skills Stack
+## Primary Skills Stack
 
 ### Data Engineering & Integration
 - ETL/ELT development, data extraction and transformation
 - Data migration, mapping, profiling, and integration
-- Data modelling, schema mapping, and transformation logic
+- Data modeling, schema mapping, and transformation logic
 - Data validation, reconciliation, and quality assurance
 - Referential integrity, anomaly detection, and automated testing
 
@@ -21,7 +21,7 @@ I'm naturally curious, enjoy solving challenging technical problems, and like fi
 - **Python:** pandas, NumPy, SciPy, matplotlib, statsmodels, Plotly
 - **SQL:** PostgreSQL, complex queries, joins, transformations, and data validation
 - **Excel:** Advanced formulas, data cleaning, KPI tracking, and reporting
-- **dbt:** Developing knowledge of analytics engineering workflows
+- **dbt:** Analytics engineering workflows
 
 ### Cloud & Development Tools
 - **AWS:** EC2, S3, RDS
@@ -39,38 +39,36 @@ I'm naturally curious, enjoy solving challenging technical problems, and like fi
 
 ---
 
-## Additional Technical & Academic Experience
+## Additional Tech Stack
 
-My scientific research background gave me experience with a broader range of programming languages, numerical tools, and technical environments.
+My research background gave me experience with a broad range of programming languages, environments, and tools:
 
 - **C/C++:** Research-level data analysis and UI tool development
-- **MATLAB:** Undergraduate research and numerical analysis
-- **ROOT / OriginPro:** Scientific data analysis and visualization
-- **LabVIEW:** Instrumentation control and UI workflows
-- **Mathematica:** Numerical modelling
-- **Linux / Ubuntu:** Academic and research environments
-- **LaTeX / Overleaf:** Scientific and technical documentation
 - **Java:** Introductory object-oriented programming
+- **MATLAB:** Undergraduate research and numerical analysis
 - **React:** Component-based development and UI prototyping
 - **Node.js:** JavaScript runtime and application development
 - **BeautifulSoup:** Python-based web scraping
 - **TensorFlow / PyTorch:** Machine learning fundamentals and coursework projects
+- **ROOT / OriginPro:** Scientific data analysis and visualization
+- **LabVIEW / LabWindows:** Instrumentation control and UI workflows
+- **Mathematica:** Numerical modelling
+- **Linux / Ubuntu:** Academic and research environments
+- **LaTeX / Overleaf:** Scientific and technical documentation
+
 
 ---
 
 ## I'm Motivated By
 
-- Turning complex data into reliable insights that support better decisions
 - Building scalable, maintainable data workflows and solving challenging technical problems
-- Experimenting, learning, and continuously improving my technical skills
+- Experimenting, learning, and continuously improving 
 - Creating useful tools, processes, and solutions
 - Supporting STEM education and making technical fields more accessible
 
 ---
 
-## Let's Connect!
-
-Feel free to explore my latest project repos or reach out on LinkedIn as I'm happy to connect or collaborate!
+## Feel free to explore my latest project repos or reach out on LinkedIn as I'm happy to connect or collaborate!
 
 - Based in **Charlottetown, PEI** | Open to **remote roles in data analytics/engineering/science**
 
