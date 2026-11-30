@@ -21,7 +21,7 @@ I'm naturally curious, enjoy solving challenging technical problems, and like fi
 - **Python:** pandas, NumPy, SciPy, matplotlib, statsmodels, Plotly
 - **SQL:** PostgreSQL, complex queries, joins, transformations, and data validation
 - **Excel:** Advanced formulas, data cleaning, KPI tracking, and reporting
-- **dbt:** Analytics engineering workflows
+- **dbt:** Automated engineering workflows
 
 ### Cloud & Development Tools
 - **AWS:** EC2, S3, RDS
