@@ -4,7 +4,7 @@ I'm a data engineer with an **MSc in Particle Astrophysics** and **4+ years of e
 
 I enjoy working with complex projects, building reliable workflows, and turning messy information into accurate, useful insights. My experience spans scientific data analysis, educational program metrics, and enterprise SaaS implementations, where I've worked with large datasets, developed ETL processes, and built validation and reconciliation workflows to maintain data quality and integrity.
 
-I'm naturally curious, enjoy solving challenging technical problems, and like finding better ways to improve things.
+I'm naturally curious and learn independently, enjoy solving challenging technical problems, and like finding better ways to improve things.
 
 ---
 
