@@ -1,4 +1,4 @@
-## Hello, World
+## Hi, I'm Caitlyn
 - Data engineer with an **MSc in Particle Astrophysics** and **4+ years of experience across data engineering, enterprise data migration, analytics, and scientific data processing**
 - Enjoy working with complex projects, building reliable workflows, and turning messy information into accurate, useful insights
 - Experience spans scientific data analysis, educational program metrics, and enterprise SaaS implementations, where I've worked with large datasets, developed ETL processes, and built validation and reconciliation workflows to maintain data quality and integrity
