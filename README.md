@@ -1,5 +1,9 @@
-Data Engineer with an **MSc in Particle Astrophysics** and **4+ years of combined experience in data engineering, software development, and computational research**. Background spans enterprise data migrations, cloud-based ETL architecture, high-performance scientific computing, and statistical modeling. I enjoy solving challenging technical problems and building systems from scratch.
---
+# Data Engineering | Scientific Computing | AI/ML
+
+Data Engineer with an **MSc in Particle Astrophysics** and **4+ years of combined experience in data engineering, software development, and computational research**.
+
+My background spans enterprise data migrations, cloud-based ETL architecture, high-performance scientific computing, and statistical modeling. I enjoy solving complex technical problems and building reliable systems from scratch.
+
 ## Tech Stack
 
 **Languages:** Python, SQL, C/C++, Java, MATLAB, Bash
@@ -14,6 +18,6 @@ Data Engineer with an **MSc in Particle Astrophysics** and **4+ years of combine
 
 **Data Analytics & Visualization:** Tableau, Matplotlib, Seaborn, Plotly, MS Excel
 
---
+---
 Based in **Canada** 🇨🇦 and open to remote/hybrid opportunities in Data Engineering/Science.
 [Connect on LinkedIn](https://www.linkedin.com/in/cdarrach/)
