@@ -1,5 +1,3 @@
-## Hi, I'm Caitlyn 👋
-
 Data Engineer with an **MSc in Particle Astrophysics** and **4+ years of combined experience in data engineering, software development, and computational research**.
 
 My background spans enterprise data migrations, cloud-based ETL architecture, high-performance scientific computing, and statistical modeling. I enjoy reverse-engineering complex systems, solving challenging technical problems, and building systems from scratch.
