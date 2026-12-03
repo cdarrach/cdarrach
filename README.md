@@ -6,9 +6,13 @@ My background spans enterprise data migrations, cloud-based ETL architecture, hi
 
 ## Tech Stack
 **Languages & Libraries:** Python (pandas, NumPy, SciPy, statsmodels, PyROOT), SQL, C/C++, Java, Bash
+
 **Data Engineering:** ETL/ELT, data integration, data modeling, automated validation, PostgreSQL, dbt, Apache Airflow, PySpark, Databricks, Great Expectations, REST APIs, CI/CD
+
 **Cloud & Development:** AWS (EC2, RDS, S3), Docker, Linux, SSH, Git/GitHub, Jupyter, Claude Code
+
 **Scientific Computing & Analytics:** HPC, distributed computing, Monte Carlo simulation, statistical modeling, ROOT, Tableau, Matplotlib, Seaborn, Plotly
+
 **AI & Machine Learning:** scikit-learn, PyTorch, TensorFlow
 
 
